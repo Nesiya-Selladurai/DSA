@@ -238,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/2516-take-k-of-each-character-from-left-and-right/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3090-maximum-length-substring-with-two-occurrences/) | Easy |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i/) | Medium |
 | [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Hard/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii/) | Hard |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/3325-count-substrings-with-k-frequency-characters-i/) | Medium |
@@ -522,6 +523,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/2962-count-subarrays-where-max-element-appears-at-least-k-times/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3095-shortest-subarray-with-or-at-least-k-i/) | Easy |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i/) | Medium |
 | [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Hard/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii/) | Hard |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/3325-count-substrings-with-k-frequency-characters-i/) | Medium |
