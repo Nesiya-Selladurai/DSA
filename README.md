@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0826-most-profit-assigning-work](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0826-most-profit-assigning-work/) | Medium |
 | [0860-lemonade-change](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/0860-lemonade-change/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0875-koko-eating-bananas/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0881-boats-to-save-people/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0930-binary-subarrays-with-sum/) | Medium |
@@ -160,6 +161,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0713-subarray-product-less-than-k](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0713-subarray-product-less-than-k/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0826-most-profit-assigning-work](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0826-most-profit-assigning-work/) | Medium |
+| [0875-koko-eating-bananas](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/1208-get-equal-substrings-within-budget/) | Medium |
