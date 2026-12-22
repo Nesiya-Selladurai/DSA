@@ -144,6 +144,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i/) | Medium |
 | [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Hard/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii/) | Hard |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/3325-count-substrings-with-k-frequency-characters-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3731-find-missing-elements/) | Easy |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/3795-minimum-subarray-length-with-distinct-sum-at-least-k/) | Medium |
@@ -244,6 +245,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i/) | Medium |
 | [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Hard/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii/) | Hard |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/3325-count-substrings-with-k-frequency-characters-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -326,6 +328,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3731-find-missing-elements/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -367,6 +370,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/1903-largest-odd-number-in-string/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Medium/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -380,6 +384,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0992-subarrays-with-k-different-integers](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Hard/0992-subarrays-with-k-different-integers/) | Hard |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nesiya-Selladurai/DSA/tree/main/Java/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
