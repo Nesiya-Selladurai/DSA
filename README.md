@@ -441,6 +441,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0175-combine-two-tables](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Easy/0175-combine-two-tables/) | Easy |
 | [0178-rank-scores](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Medium/0178-rank-scores/) | Medium |
 | [0180-consecutive-numbers](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Medium/0180-consecutive-numbers/) | Medium |
 | [0184-department-highest-salary](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Medium/0184-department-highest-salary/) | Medium |
