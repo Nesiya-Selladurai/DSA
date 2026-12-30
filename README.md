@@ -444,6 +444,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0175-combine-two-tables](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Easy/0175-combine-two-tables/) | Easy |
 | [0178-rank-scores](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Medium/0178-rank-scores/) | Medium |
 | [0180-consecutive-numbers](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Medium/0180-consecutive-numbers/) | Medium |
+| [0181-employees-earning-more-than-their-managers](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Easy/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0184-department-highest-salary](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Medium/0184-department-highest-salary/) | Medium |
 | [0185-department-top-three-salaries](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Hard/0185-department-top-three-salaries/) | Hard |
 | [0511-game-play-analysis-i](https://github.com/Nesiya-Selladurai/DSA/tree/main/MySQL/Easy/0511-game-play-analysis-i/) | Easy |
